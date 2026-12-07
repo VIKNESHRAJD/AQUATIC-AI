@@ -1,0 +1,48 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Datasets
+data.zip
+*.zip
+data/raw/
+data/external/
+data/processed/
+data/metadata/
+data/splits/
+
+# Audio files
+*.wav
+*.mp3
+*.flac
+*.m4a
+
+# Model weights
+models/checkpoints/
+models/pretrained/
+*.pt
+*.pth
+*.keras
+*.h5
+*.safetensors
+
+# Original project
+legacy/
+
+# Generated experiments
+results/
+mlruns/
+cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Operating system
+.DS_Store
+Thumbs.db
